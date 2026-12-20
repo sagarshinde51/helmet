@@ -2,3 +2,6 @@ streamlit
 streamlit-geolocation
 pandas
 requests
+folium
+streamlit-folium
+mysql-connector-python
